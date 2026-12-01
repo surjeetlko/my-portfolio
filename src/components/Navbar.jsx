@@ -19,8 +19,9 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "#home" },
-    { name: "About & Leadership", href: "#about" },
-    { name: "Skills & Stack", href: "#skills" },
+    { name: "About", href: "#about" },
+    { name: "Experience", href: "#experience" },
+    { name: "Skills", href: "#skills" },
     { name: "Microservices (30+)", href: "#microservices" },
     { name: "Certifications", href: "#certificates" },
     { name: "Contact", href: "#contact" },

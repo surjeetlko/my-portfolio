@@ -55,7 +55,7 @@ const AboutLeadership = () => {
             </p>
 
             <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-              Over the past two years, I have spearheaded the containerization of <strong className="text-cyan-400">28+ hospital microservices</strong>—ranging from real-time 12-lead ECG ingestion pipelines (GE MAC 2000, Philips TC35) to AI camera vision systems and continuous ICU telemetry dashboards.
+              Over the past <strong className="text-white">2.5+ years</strong>, I have spearheaded the containerization of <strong className="text-cyan-400">28+ hospital microservices</strong>—ranging from real-time 12-lead ECG ingestion pipelines (GE MAC 2000, Philips TC35) to AI camera vision systems and continuous ICU telemetry dashboards.
             </p>
 
             <div className="space-y-3 pt-2">

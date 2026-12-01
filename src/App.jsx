@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import AboutLeadership from "./components/AboutLeadership";
+import Experience from "./components/Experience";
 import SkillsStack from "./components/SkillsStack";
 import MicroservicesShowcase from "./components/MicroservicesShowcase";
 import Projects from "./components/Projects";
@@ -15,6 +16,7 @@ function App() {
       <main>
         <Hero />
         <AboutLeadership />
+        <Experience />
         <SkillsStack />
         <MicroservicesShowcase />
         <Projects />

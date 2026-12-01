@@ -613,8 +613,8 @@ export const projectsData = [
 
 // Key stats counter data
 export const statsData = [
-  { value: "28+", label: "Medical Microservices Migrated" },
-  { value: "99.9%", label: "System Uptime & Reliability" },
-  { value: "25+", label: "Production Deployments" },
-  { value: "8+ Yrs", label: "Tech & Leadership Experience" }
+  { value: "28+", label: "Production Microservices" },
+  { value: "99.9%", label: "System Uptime & SLA" },
+  { value: "10+ Yrs", label: "Total Tech & Leadership" },
+  { value: "500+", label: "Engineers & Students Mentored" }
 ];

@@ -56,9 +56,25 @@ const Contact = () => {
         <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
           Let's Build & <span className="text-gradient-cyan">Scale Together</span>
         </h2>
-        <p className="text-gray-400 text-sm md:text-base mb-12 max-w-2xl mx-auto leading-relaxed">
-          Open for AI deployment engineering, MLOps leadership, microservice architecture consulting, or technical collaboration.
+        <p className="text-gray-400 text-sm md:text-base mb-6 max-w-2xl mx-auto leading-relaxed">
+          Actively open to full-time <strong className="text-white">AI Deployment Engineer</strong>, <strong className="text-white">MLOps Engineer</strong>, and <strong className="text-white">Python Backend / Systems Lead</strong> roles (Remote, Hybrid, or Relocation), as well as architecture consulting.
         </p>
+
+        {/* Target Roles Pill Strip */}
+        <div className="flex flex-wrap justify-center gap-2 mb-10">
+          <span className="px-3 py-1 rounded-full text-xs font-mono bg-emerald-950/70 text-emerald-300 border border-emerald-700/60">
+            Immediate / Short Notice
+          </span>
+          <span className="px-3 py-1 rounded-full text-xs font-mono bg-blue-950/70 text-blue-300 border border-blue-800/60">
+            AI Deployment &amp; MLOps
+          </span>
+          <span className="px-3 py-1 rounded-full text-xs font-mono bg-cyan-950/70 text-cyan-300 border border-cyan-800/60">
+            Python / FastAPI / Docker / K8s
+          </span>
+          <span className="px-3 py-1 rounded-full text-xs font-mono bg-gray-800 text-gray-300 border border-gray-700">
+            Remote • Hybrid • Onsite
+          </span>
+        </div>
         
         {/* Contact Info Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12 text-left">
